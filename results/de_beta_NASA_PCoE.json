@@ -1,0 +1,133 @@
+[
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 0.0,
+    "n_variaveis_ativas": 6,
+    "variaveis_ativas": [
+      "discharge_ah_lag1",
+      "discharge_ah_mm5",
+      "v_max_mm5",
+      "v_min_lag1",
+      "v_min_mm5",
+      "duration_s_lag1"
+    ],
+    "alpha": 1.3418844557636158,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 0.95,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  },
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 0.1,
+    "n_variaveis_ativas": 1,
+    "variaveis_ativas": [
+      "v_max_lag1"
+    ],
+    "alpha": 0.9132104993571376,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 13.68,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  },
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 0.5,
+    "n_variaveis_ativas": 1,
+    "variaveis_ativas": [
+      "coulombic_efficiency_lag1"
+    ],
+    "alpha": 1.4267195997662299,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 8.33,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  },
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 1.0,
+    "n_variaveis_ativas": 1,
+    "variaveis_ativas": [
+      "v_max_mm5"
+    ],
+    "alpha": 1.0795625840482042,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 8.63,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  },
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 1.5,
+    "n_variaveis_ativas": 1,
+    "variaveis_ativas": [
+      "charge_ah_lag1"
+    ],
+    "alpha": 0.12381107554214088,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 11.12,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  },
+  {
+    "dataset": "NASA_PCoE",
+    "beta": 2.0,
+    "n_variaveis_ativas": 1,
+    "variaveis_ativas": [
+      "v_max_mm5"
+    ],
+    "alpha": 0.16104448332203825,
+    "mae_teste": 0.1227668878912791,
+    "rmse_teste": 0.1450628222279407,
+    "r2_teste": -2.2497660141384954,
+    "segundos": 9.47,
+    "celulas_teste": [
+      "B0005",
+      "B0006",
+      "B0018",
+      "B0034",
+      "B0043"
+    ],
+    "fracao_censurada": 0.2941176470588235
+  }
+]
